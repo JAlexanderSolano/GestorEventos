@@ -1,0 +1,17 @@
+table,
+thead,
+tr,
+th {
+  color: white;
+  background-color: #0d6efd;
+}
+
+.btnImage {
+  border-radius: 20px;
+  width: 100%;
+  height: 55px;
+}
+
+.hideCells {
+  display: none;
+}

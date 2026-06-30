@@ -1,0 +1,62 @@
+<div class="modal fade" id="eventModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Evento - Generar evento</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+        ></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="mb-2">
+          <label class="form-label">Name</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="this.reservation.name"
+          />
+        </div>
+
+        <div class="mb-2">
+          <label class="form-label">Last Name</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="this.reservation.last_name"
+          />
+        </div>
+        <div class="mb-2">
+          <label class="form-label">Email</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="this.reservation.email"
+          />
+        </div>
+        <div class="mb-2">
+          <label class="form-label">Cantidad</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="this.reservation.quanty"
+          />
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">
+          Cancel
+          <i class="fa-solid fa-ban"></i>
+        </button>
+
+        <button class="btn btn-success" (click)="saveResrvation()">
+          Save
+          <i class="fa-regular fa-floppy-disk"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

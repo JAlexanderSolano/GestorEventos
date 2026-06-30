@@ -1,0 +1,60 @@
+<div class="row justify-content-center">
+  <div class="col-5 colizquierda">
+    <div class="card cardleft">
+      <div class="card cardsInternas">
+        <div class="card-body">
+          <img
+            [src]="imgUser"
+            alt="imagenusuario.jpg"
+            class="imgPerfil img-fluid"
+          />
+          <h2 class="text-center text-primary">Bienvenido {{ lblUsername }}</h2>
+        </div>
+      </div>
+      <br />
+      <div class="card cardsInternas">
+        <div class="card-body">
+          <div class="mb-2">
+            <div class="btnOpciones btn-block" (click)="RegisterEvent()">
+              <i class="fa-regular fa-address-card"></i>
+              Registar evento
+            </div>
+            <app-event></app-event>
+          </div>
+          <div class="mb-2">
+            <div class="btnOpciones btn-block" (click)="ListReservation()">
+              <i class="fa-solid fa-list-check"></i>
+              Listar reservas
+            </div>
+          </div>
+          <div class="mb-2">
+            <div class="btnOpciones btn-block" (click)="ListReservation()">
+              <i class="fa-solid fa-chart-line"></i>
+              Generar reporte
+            </div>
+          </div>
+          <div class="mb-2">
+            <div class="btnOpciones btn-block" (click)="Exit()">
+              <i class="fa-solid fa-right-from-bracket"></i>
+              Salir
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-7">
+    <div class="card cardright">
+      <div class="card-body">
+        <iframe
+          src=""
+          frameborder="0"
+          [src]="urlFrame"
+          width="100%"
+          height="100%"
+        >
+        </iframe>
+      </div>
+    </div>
+  </div>
+</div>

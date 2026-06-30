@@ -1,0 +1,23 @@
+table,
+thead,
+tr,
+th {
+  color: white;
+  background-color: #0d6efd;
+}
+
+.btnImage {
+  border-radius: 20px;
+  width: 100%;
+  height: 55px;
+}
+
+.hideCells {
+  display: none;
+}
+
+.cardextend {
+  margin-left: -17%;
+  height: 99vh;
+  width: 659px;
+}
